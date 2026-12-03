@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://cdn-v2.meme.com/memes/nikola-tesla-and-albert-einstein/nikola-tesla-and-albert-einstein-tesla-einstein-caricature-illustration.webp" width="80%">
+  <img src="https://cdn-v2.meme.com/memes/nikola-tesla-and-albert-einstein/nikola-tesla-and-albert-einstein-tesla-einstein-caricature-illustration.webp" width="100%">
 </p>
 
 
