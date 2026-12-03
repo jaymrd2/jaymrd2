@@ -7,7 +7,8 @@
 
 
 
-- Passionate about game development and interactive experiences
+- Estudando **Ciência da Computação** na CESAR School.  
+- Desenvolvedor de **jogos indie e frontend** em construção.  
 - Building games with Unity and Godot, while improving my skills in C#, C/C++ and Python
 - Interested in building games, web apps and software development
 - Open to collaborative projects and learning opportunities
