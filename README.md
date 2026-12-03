@@ -6,13 +6,7 @@
 <h1 align="center">Oi, Meu nome é Gabriel</h1>
 
 
-
-- Estudando **Ciência da Computação** na CESAR School.  
-- Desenvolvedor de **jogos indie e frontend** em construção.  
-- Building games with Unity and Godot, while improving my skills in C#, C/C++ and Python
-- Interested in building games, web apps and software development
-- Open to collaborative projects and learning opportunities
-- Gamer, Amateur sim racer and Star Wars fan
+Sou estudante de Ciência da Computação na CESAR School. Gosto de desenvolvimento de software, principalmente desenvolvimento web e de jogos. Tenho maior afinidade com front-end, mas também tenho interesse em outras áreas, como cibersegurança. Atualmente, estou estudando JavaScript.
 
 
 <div align='center'> 
