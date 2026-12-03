@@ -6,7 +6,7 @@
 <h1 align="center">Oi, Meu nome é Gabriel</h1>
 
 
-Sou estudante de Ciência da Computação na CESAR School. Gosto de desenvolvimento de software, principalmente desenvolvimento web e de jogos. Tenho maior afinidade com front-end, mas também tenho interesse em outras áreas, como cibersegurança. Atualmente, estou estudando JavaScript.
+Sou estudante de Ciência da Computação na CESAR School. Gosto de desenvolvimento de software, principalmente desenvolvimento web e de jogos. Tenho maior afinidade com front-end, mas também tenho interesse em outras áreas, como cibersegurança. Atualmente, estou estudando JavaScript e TypeScript.
 
 
 <div align='center'> 
